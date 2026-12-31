@@ -1,0 +1,17 @@
+{
+  "systems": [
+    "crm",
+    "mail",
+    "logs"
+  ],
+  "receipts": [
+    [
+      "crm",
+      "done"
+    ],
+    [
+      "mail",
+      "queued"
+    ]
+  ]
+}
